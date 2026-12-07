@@ -1,0 +1,72 @@
+{
+  "content_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+  "wrong_sha": "ab14ef45ac6d35b4311e907b89174a07cc2c80b6b768dbbe1f4ff08902da122c",
+  "manifests": {
+    "PSA-A": {
+      "code": "MANIFEST-PSA-A",
+      "accession": "PSA-A",
+      "readback": "RB-PSA-A",
+      "sha": "ec5473e1c6775277d2e8cc289be2766b88cfb61542d2b728d3aa8899cb0974c9",
+      "released_by": "admin",
+      "released_at": "2026-12-07T23:06:21.912467+00:00",
+      "ring": "RING-PSA-A",
+      "photo": "PHOTO-PSA-A",
+      "receipt": "RECEIPT-PSA-A",
+      "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada"
+    },
+    "PSA-B": {
+      "code": "MANIFEST-PSA-B",
+      "accession": "PSA-B",
+      "readback": "RB-PSA-B",
+      "sha": "dd56c370adc7b5efb7897fb441ac99e3acffce7add09820d992affd3825f62b6",
+      "released_by": "admin",
+      "released_at": "2026-12-07T23:06:21.947829+00:00",
+      "ring": "RING-PSA-B",
+      "photo": "PHOTO-PSA-B",
+      "receipt": "RECEIPT-PSA-B",
+      "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada"
+    }
+  },
+  "late_readback": {
+    "request_id": "225ce552b4cd4c1c9aec389b47248338",
+    "code": "RB-PSA-D",
+    "inspection_code": "INSP-PSA-D",
+    "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+    "device_receipt": "RECEIPT-PSA-D-LATE",
+    "recorded_by": "operator"
+  },
+  "c_failures": [
+    {
+      "request_id": "4e780a23d742400a994b2f7aa763d4e2",
+      "status": 409,
+      "detail": "Read-only capture needs the exact declared content digest"
+    },
+    {
+      "request_id": "9ce85b37b1da4213b3d8cb49b768e7bf",
+      "status": 409,
+      "detail": "Read-only capture needs the exact declared content digest"
+    }
+  ],
+  "c_manifest_reject": {
+    "request_id": "65842f54577f4a01aa00ff6d1c4be7c0",
+    "detail": "Read-only archive evidence not found"
+  },
+  "cross_disc_rejects": [
+    {
+      "request_id": "ac50e9bd4d934693bbb446562eacd028",
+      "detail": "Read-back is not from this accession and exact content"
+    },
+    {
+      "request_id": "42d64c577a9e417d9aa16d39c246786b",
+      "detail": "Record already exists"
+    },
+    {
+      "request_id": "6b5132f75634483886700e8306c38d08",
+      "detail": "Read-back is not from this accession and exact content"
+    }
+  ],
+  "operator_forbidden": {
+    "request_id": "4171257630264b9bbe973552cfcc0848",
+    "detail": "Role is not permitted for this operation"
+  }
+}

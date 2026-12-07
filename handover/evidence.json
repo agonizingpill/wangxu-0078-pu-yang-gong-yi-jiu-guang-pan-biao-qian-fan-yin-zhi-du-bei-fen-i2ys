@@ -1,0 +1,1352 @@
+{
+  "content_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+  "wrong_sha": "ab14ef45ac6d35b4311e907b89174a07cc2c80b6b768dbbe1f4ff08902da122c",
+  "signed": {
+    "PSA-A": {
+      "code": "MANIFEST-PSA-A",
+      "accession_code": "PSA-A",
+      "readback_code": "RB-PSA-A",
+      "manifest_sha": "ec5473e1c6775277d2e8cc289be2766b88cfb61542d2b728d3aa8899cb0974c9",
+      "evidence": {
+        "accession": "PSA-A",
+        "side_photo": "PHOTO-PSA-A",
+        "orientation": "face",
+        "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "physical_ring": "RING-PSA-A",
+        "read_only_receipt": "RECEIPT-PSA-A"
+      },
+      "released_by": "admin",
+      "released_at": "2026-12-07T23:06:21.912467+00:00"
+    },
+    "PSA-B": {
+      "code": "MANIFEST-PSA-B",
+      "accession_code": "PSA-B",
+      "readback_code": "RB-PSA-B",
+      "manifest_sha": "dd56c370adc7b5efb7897fb441ac99e3acffce7add09820d992affd3825f62b6",
+      "evidence": {
+        "accession": "PSA-B",
+        "side_photo": "PHOTO-PSA-B",
+        "orientation": "face",
+        "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "physical_ring": "RING-PSA-B",
+        "read_only_receipt": "RECEIPT-PSA-B"
+      },
+      "released_by": "admin",
+      "released_at": "2026-12-07T23:06:21.947829+00:00"
+    }
+  },
+  "late_readback": {
+    "code": "RB-PSA-D",
+    "inspection_code": "INSP-PSA-D",
+    "expected_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+    "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+    "device_receipt": "RECEIPT-PSA-D-LATE",
+    "recorded_by": "operator"
+  },
+  "failures": {
+    "digest_mismatch": {
+      "detail": "Read-only capture needs the exact declared content digest"
+    },
+    "not_write_blocked": {
+      "detail": "Read-only capture needs the exact declared content digest"
+    }
+  },
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200,
+      "request_id": "f19b132cf08a485782e87963d27ddee3",
+      "response": {
+        "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaXNzIjoid2FuZ3h1LTAwNzgiLCJpYXQiOjE3OTY2ODQ3NzksImV4cCI6MTc5NjY5MTk3OX0.4ahq3Q5BsnNQ76pflN_reflfoFbazi5ji72nZJj-2kY",
+        "token_type": "bearer",
+        "username": "admin",
+        "role": "admin"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200,
+      "request_id": "5473424970534219b481988bd2ea433b",
+      "response": {
+        "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaXNzIjoid2FuZ3h1LTAwNzgiLCJpYXQiOjE3OTY2ODQ3NzksImV4cCI6MTc5NjY5MTk3OX0.85SbSYkBOQQJhrhyHRtmxDYgxnJeRFl6HKvhlmSQwTI",
+        "token_type": "bearer",
+        "username": "operator",
+        "role": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200,
+      "request_id": "ca01678ce15e4b0bbb9fd434beac45fe",
+      "response": {
+        "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwiaXNzIjoid2FuZ3h1LTAwNzgiLCJpYXQiOjE3OTY2ODQ3ODAsImV4cCI6MTc5NjY5MTk4MH0.r8TqO1uRr4uswN00aun6MljByMQ6LqvOONqV3kbPKo0",
+        "token_type": "bearer",
+        "username": "viewer",
+        "role": "viewer"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions",
+      "status": 201,
+      "request_id": "20f6eb5dc8854eb798796d89fee47044",
+      "response": {
+        "code": "PSA-A",
+        "title": "潮桥公益片下午交接批次",
+        "physical_ring": "RING-PSA-A",
+        "license": "authorised",
+        "declared_digest": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "prototype_hex": "0101010101010101",
+        "radial_landmarks": [
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions",
+      "status": 201,
+      "request_id": "d8a268e852bf41ef99c8c078c925b3d6",
+      "response": {
+        "code": "PSA-B",
+        "title": "潮桥公益片下午交接批次",
+        "physical_ring": "RING-PSA-B",
+        "license": "authorised",
+        "declared_digest": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "prototype_hex": "0202020202020202",
+        "radial_landmarks": [
+          0.6,
+          0.5,
+          0.4,
+          0.3,
+          0.2,
+          0.1
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions",
+      "status": 201,
+      "request_id": "8238b08dde1d4eca8dae7d97482df31b",
+      "response": {
+        "code": "PSA-C",
+        "title": "潮桥公益片下午交接批次",
+        "physical_ring": "RING-PSA-C",
+        "license": "authorised",
+        "declared_digest": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "prototype_hex": "0404040404040404",
+        "radial_landmarks": [
+          0.15,
+          0.45,
+          0.75,
+          0.85,
+          0.55,
+          0.25
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions",
+      "status": 201,
+      "request_id": "ca11b816150340eca54255d5f957eaa4",
+      "response": {
+        "code": "PSA-D",
+        "title": "潮桥公益片下午交接批次",
+        "physical_ring": "RING-PSA-D",
+        "license": "authorised",
+        "declared_digest": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "prototype_hex": "0808080808080808",
+        "radial_landmarks": [
+          0.9,
+          0.8,
+          0.7,
+          0.6,
+          0.5,
+          0.4
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-A/labels",
+      "status": 201,
+      "request_id": "686a71a45a6c48919c7e3d833245c7d5",
+      "response": {
+        "code": "INSP-PSA-A",
+        "accession_code": "PSA-A",
+        "label_hex": "0101010101010101",
+        "radii": [
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6
+        ],
+        "optical_ref": "OPT-PSA-A",
+        "collected_by": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-B/labels",
+      "status": 201,
+      "request_id": "ef65c25aa47b470cb5c5b204308be006",
+      "response": {
+        "code": "INSP-PSA-B",
+        "accession_code": "PSA-B",
+        "label_hex": "0202020202020202",
+        "radii": [
+          0.6,
+          0.5,
+          0.4,
+          0.3,
+          0.2,
+          0.1
+        ],
+        "optical_ref": "OPT-PSA-B",
+        "collected_by": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-C/labels",
+      "status": 201,
+      "request_id": "23b157c8168f4a0db73ce81a66092c44",
+      "response": {
+        "code": "INSP-PSA-C",
+        "accession_code": "PSA-C",
+        "label_hex": "0404040404040404",
+        "radii": [
+          0.15,
+          0.45,
+          0.75,
+          0.85,
+          0.55,
+          0.25
+        ],
+        "optical_ref": "OPT-PSA-C",
+        "collected_by": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-D/labels",
+      "status": 201,
+      "request_id": "02fd7cae2318420eb11aa74450cef86a",
+      "response": {
+        "code": "INSP-PSA-D",
+        "accession_code": "PSA-D",
+        "label_hex": "0808080808080808",
+        "radii": [
+          0.9,
+          0.8,
+          0.7,
+          0.6,
+          0.5,
+          0.4
+        ],
+        "optical_ref": "OPT-PSA-D",
+        "collected_by": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-A/predict",
+      "status": 202,
+      "request_id": "456b446b31c546b292619c7137b62c5a",
+      "response": {
+        "job": {
+          "id": 1,
+          "kind": "orient_disc_label",
+          "status": "queued"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/1",
+      "status": 200,
+      "request_id": "48b8bda0281e491185bec344d1772750",
+      "response": {
+        "id": 1,
+        "kind": "orient_disc_label",
+        "status": "queued",
+        "result": null,
+        "error": null,
+        "created_at": "2026-12-07T23:06:20.330825+00:00",
+        "completed_at": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/1",
+      "status": 200,
+      "request_id": "7e737a737e9548ce8dfb9d8778c88254",
+      "response": {
+        "id": 1,
+        "kind": "orient_disc_label",
+        "status": "succeeded",
+        "result": {
+          "score": 0.0,
+          "margin": 0.1625,
+          "candidates": [
+            {
+              "code": "PSA-A",
+              "distance": 0.0,
+              "orientation": "face"
+            },
+            {
+              "code": "PSA-B",
+              "distance": 0.1625,
+              "orientation": "mirrored"
+            },
+            {
+              "code": "PSA-C",
+              "distance": 0.25583333333333336,
+              "orientation": "face"
+            },
+            {
+              "code": "PSA-A",
+              "distance": 0.2675,
+              "orientation": "mirrored"
+            }
+          ],
+          "orientation": "face",
+          "inspection_code": "INSP-PSA-A",
+          "reference_digest": "b438f26ddb6f16288528ac740a83589e220bcfc8895a1509292de03137bc47f1",
+          "nearest_accession": "PSA-A"
+        },
+        "error": null,
+        "created_at": "2026-12-07T23:06:20.330825+00:00",
+        "completed_at": "2026-12-07T23:06:20.580802+00:00"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-B/predict",
+      "status": 202,
+      "request_id": "029a68f250174fa390d4fa6859cd7113",
+      "response": {
+        "job": {
+          "id": 2,
+          "kind": "orient_disc_label",
+          "status": "queued"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/2",
+      "status": 200,
+      "request_id": "ea4773d062154e1ea0d03a5ddac6607a",
+      "response": {
+        "id": 2,
+        "kind": "orient_disc_label",
+        "status": "queued",
+        "result": null,
+        "error": null,
+        "created_at": "2026-12-07T23:06:20.659293+00:00",
+        "completed_at": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/2",
+      "status": 200,
+      "request_id": "78e282f55f7240598f9971078ca60a64",
+      "response": {
+        "id": 2,
+        "kind": "orient_disc_label",
+        "status": "succeeded",
+        "result": {
+          "score": 0.0,
+          "margin": 0.1625,
+          "candidates": [
+            {
+              "code": "PSA-B",
+              "distance": 0.0,
+              "orientation": "face"
+            },
+            {
+              "code": "PSA-A",
+              "distance": 0.1625,
+              "orientation": "mirrored"
+            },
+            {
+              "code": "PSA-C",
+              "distance": 0.25583333333333336,
+              "orientation": "mirrored"
+            },
+            {
+              "code": "PSA-A",
+              "distance": 0.2675,
+              "orientation": "face"
+            }
+          ],
+          "orientation": "face",
+          "inspection_code": "INSP-PSA-B",
+          "reference_digest": "b438f26ddb6f16288528ac740a83589e220bcfc8895a1509292de03137bc47f1",
+          "nearest_accession": "PSA-B"
+        },
+        "error": null,
+        "created_at": "2026-12-07T23:06:20.659293+00:00",
+        "completed_at": "2026-12-07T23:06:20.895742+00:00"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-C/predict",
+      "status": 202,
+      "request_id": "37d191261b8d424cb9447fcb647382c3",
+      "response": {
+        "job": {
+          "id": 3,
+          "kind": "orient_disc_label",
+          "status": "queued"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/3",
+      "status": 200,
+      "request_id": "ae191aa4d1cb4effb1aa853c3b052654",
+      "response": {
+        "id": 3,
+        "kind": "orient_disc_label",
+        "status": "queued",
+        "result": null,
+        "error": null,
+        "created_at": "2026-12-07T23:06:20.960069+00:00",
+        "completed_at": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/3",
+      "status": 200,
+      "request_id": "2aa9019c0588415ea7036c937b8860fb",
+      "response": {
+        "id": 3,
+        "kind": "orient_disc_label",
+        "status": "succeeded",
+        "result": {
+          "score": 0.0,
+          "margin": 0.1975,
+          "candidates": [
+            {
+              "code": "PSA-C",
+              "distance": 0.0,
+              "orientation": "face"
+            },
+            {
+              "code": "PSA-C",
+              "distance": 0.1975,
+              "orientation": "mirrored"
+            },
+            {
+              "code": "PSA-D",
+              "distance": 0.25,
+              "orientation": "mirrored"
+            },
+            {
+              "code": "PSA-A",
+              "distance": 0.25583333333333336,
+              "orientation": "face"
+            }
+          ],
+          "orientation": "face",
+          "inspection_code": "INSP-PSA-C",
+          "reference_digest": "b438f26ddb6f16288528ac740a83589e220bcfc8895a1509292de03137bc47f1",
+          "nearest_accession": "PSA-C"
+        },
+        "error": null,
+        "created_at": "2026-12-07T23:06:20.960069+00:00",
+        "completed_at": "2026-12-07T23:06:21.181814+00:00"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-D/predict",
+      "status": 202,
+      "request_id": "81d00c723f5f4e0d88b5a98f2d56597b",
+      "response": {
+        "job": {
+          "id": 4,
+          "kind": "orient_disc_label",
+          "status": "queued"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/4",
+      "status": 200,
+      "request_id": "4fc67b8e3e9845c0bd8ba27eae86cdf1",
+      "response": {
+        "id": 4,
+        "kind": "orient_disc_label",
+        "status": "queued",
+        "result": null,
+        "error": null,
+        "created_at": "2026-12-07T23:06:21.247889+00:00",
+        "completed_at": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/4",
+      "status": 200,
+      "request_id": "8e93a1a98fc642a694c212867e563c02",
+      "response": {
+        "id": 4,
+        "kind": "orient_disc_label",
+        "status": "succeeded",
+        "result": {
+          "score": 0.0,
+          "margin": 0.25,
+          "candidates": [
+            {
+              "code": "PSA-D",
+              "distance": 0.0,
+              "orientation": "face"
+            },
+            {
+              "code": "PSA-C",
+              "distance": 0.25,
+              "orientation": "mirrored"
+            },
+            {
+              "code": "PSA-C",
+              "distance": 0.25583333333333336,
+              "orientation": "face"
+            },
+            {
+              "code": "PSA-A",
+              "distance": 0.2675,
+              "orientation": "mirrored"
+            }
+          ],
+          "orientation": "face",
+          "inspection_code": "INSP-PSA-D",
+          "reference_digest": "b438f26ddb6f16288528ac740a83589e220bcfc8895a1509292de03137bc47f1",
+          "nearest_accession": "PSA-D"
+        },
+        "error": null,
+        "created_at": "2026-12-07T23:06:21.247889+00:00",
+        "completed_at": "2026-12-07T23:06:21.442885+00:00"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-A/reverse-proof",
+      "status": 201,
+      "request_id": "5ce9f98ec83f434f9f6a266299cba058",
+      "response": {
+        "inspection_code": "INSP-PSA-A",
+        "physical_ring": "RING-PSA-A",
+        "photo_ref": "PHOTO-PSA-A",
+        "witnessed_by": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-B/reverse-proof",
+      "status": 201,
+      "request_id": "b3a9388d2f1a4c2c82c9d34333f8086f",
+      "response": {
+        "inspection_code": "INSP-PSA-B",
+        "physical_ring": "RING-PSA-B",
+        "photo_ref": "PHOTO-PSA-B",
+        "witnessed_by": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-C/reverse-proof",
+      "status": 201,
+      "request_id": "c75d2244577a41b589f7252d3c525eb7",
+      "response": {
+        "inspection_code": "INSP-PSA-C",
+        "physical_ring": "RING-PSA-C",
+        "photo_ref": "PHOTO-PSA-C",
+        "witnessed_by": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-D/reverse-proof",
+      "status": 201,
+      "request_id": "c562308cb0654b899f82c34f769e19fc",
+      "response": {
+        "inspection_code": "INSP-PSA-D",
+        "physical_ring": "RING-PSA-D",
+        "photo_ref": "PHOTO-PSA-D",
+        "witnessed_by": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-A/readbacks",
+      "status": 201,
+      "request_id": "8c0514c989f546feae122f2b876e874e",
+      "response": {
+        "code": "RB-PSA-A",
+        "inspection_code": "INSP-PSA-A",
+        "expected_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "device_receipt": "RECEIPT-PSA-A",
+        "recorded_by": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-B/readbacks",
+      "status": 201,
+      "request_id": "a910f48182d043c1b37e2288214f0107",
+      "response": {
+        "code": "RB-PSA-B",
+        "inspection_code": "INSP-PSA-B",
+        "expected_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "device_receipt": "RECEIPT-PSA-B",
+        "recorded_by": "operator"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-C/readbacks",
+      "status": 409,
+      "request_id": "4e780a23d742400a994b2f7aa763d4e2",
+      "response": {
+        "detail": "Read-only capture needs the exact declared content digest"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-C/readbacks",
+      "status": 409,
+      "request_id": "9ce85b37b1da4213b3d8cb49b768e7bf",
+      "response": {
+        "detail": "Read-only capture needs the exact declared content digest"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/readbacks/RB-PSA-C",
+      "status": 404,
+      "request_id": "59f29f7555274da59cfc01e8b93bee65",
+      "response": {
+        "detail": "Read-only archive evidence not found"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-A/manifests",
+      "status": 201,
+      "request_id": "dfecb05bd0684243a3c393f50d331c9c",
+      "response": {
+        "code": "MANIFEST-PSA-A",
+        "accession_code": "PSA-A",
+        "readback_code": "RB-PSA-A",
+        "manifest_sha": "ec5473e1c6775277d2e8cc289be2766b88cfb61542d2b728d3aa8899cb0974c9",
+        "evidence": {
+          "accession": "PSA-A",
+          "side_photo": "PHOTO-PSA-A",
+          "orientation": "face",
+          "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+          "physical_ring": "RING-PSA-A",
+          "read_only_receipt": "RECEIPT-PSA-A"
+        },
+        "released_by": "admin",
+        "released_at": "2026-12-07T23:06:21.912467+00:00"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-B/manifests",
+      "status": 201,
+      "request_id": "6fa5cf2cba3b419981bc8ebd2e977130",
+      "response": {
+        "code": "MANIFEST-PSA-B",
+        "accession_code": "PSA-B",
+        "readback_code": "RB-PSA-B",
+        "manifest_sha": "dd56c370adc7b5efb7897fb441ac99e3acffce7add09820d992affd3825f62b6",
+        "evidence": {
+          "accession": "PSA-B",
+          "side_photo": "PHOTO-PSA-B",
+          "orientation": "face",
+          "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+          "physical_ring": "RING-PSA-B",
+          "read_only_receipt": "RECEIPT-PSA-B"
+        },
+        "released_by": "admin",
+        "released_at": "2026-12-07T23:06:21.947829+00:00"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-C/manifests",
+      "status": 404,
+      "request_id": "65842f54577f4a01aa00ff6d1c4be7c0",
+      "response": {
+        "detail": "Read-only archive evidence not found"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-A/manifests",
+      "status": 409,
+      "request_id": "ac50e9bd4d934693bbb446562eacd028",
+      "response": {
+        "detail": "Read-back is not from this accession and exact content"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-A/manifests",
+      "status": 409,
+      "request_id": "42d64c577a9e417d9aa16d39c246786b",
+      "response": {
+        "detail": "Record already exists"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-B/manifests",
+      "status": 403,
+      "request_id": "4171257630264b9bbe973552cfcc0848",
+      "response": {
+        "detail": "Role is not permitted for this operation"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/manifests/MANIFEST-PSA-A",
+      "status": 200,
+      "request_id": "d15e121144074fd1a3c3f3c4515183ba",
+      "response": {
+        "code": "MANIFEST-PSA-A",
+        "accession_code": "PSA-A",
+        "readback_code": "RB-PSA-A",
+        "manifest_sha": "ec5473e1c6775277d2e8cc289be2766b88cfb61542d2b728d3aa8899cb0974c9",
+        "evidence": {
+          "accession": "PSA-A",
+          "side_photo": "PHOTO-PSA-A",
+          "orientation": "face",
+          "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+          "physical_ring": "RING-PSA-A",
+          "read_only_receipt": "RECEIPT-PSA-A"
+        },
+        "released_by": "admin",
+        "released_at": "2026-12-07T23:06:21.912467+00:00"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/manifests/MANIFEST-PSA-B",
+      "status": 200,
+      "request_id": "a0fbbc2f73e4448380bf9aa4ddb8d644",
+      "response": {
+        "code": "MANIFEST-PSA-B",
+        "accession_code": "PSA-B",
+        "readback_code": "RB-PSA-B",
+        "manifest_sha": "dd56c370adc7b5efb7897fb441ac99e3acffce7add09820d992affd3825f62b6",
+        "evidence": {
+          "accession": "PSA-B",
+          "side_photo": "PHOTO-PSA-B",
+          "orientation": "face",
+          "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+          "physical_ring": "RING-PSA-B",
+          "read_only_receipt": "RECEIPT-PSA-B"
+        },
+        "released_by": "admin",
+        "released_at": "2026-12-07T23:06:21.947829+00:00"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/labels/INSP-PSA-D/readbacks",
+      "status": 201,
+      "request_id": "225ce552b4cd4c1c9aec389b47248338",
+      "response": {
+        "code": "RB-PSA-D",
+        "inspection_code": "INSP-PSA-D",
+        "expected_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+        "device_receipt": "RECEIPT-PSA-D-LATE",
+        "recorded_by": "operator"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/manifests/MANIFEST-PSA-A",
+      "status": 200,
+      "request_id": "5707263b3f354e699d4088264b495571",
+      "response": {
+        "code": "MANIFEST-PSA-A",
+        "accession_code": "PSA-A",
+        "readback_code": "RB-PSA-A",
+        "manifest_sha": "ec5473e1c6775277d2e8cc289be2766b88cfb61542d2b728d3aa8899cb0974c9",
+        "evidence": {
+          "accession": "PSA-A",
+          "side_photo": "PHOTO-PSA-A",
+          "orientation": "face",
+          "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+          "physical_ring": "RING-PSA-A",
+          "read_only_receipt": "RECEIPT-PSA-A"
+        },
+        "released_by": "admin",
+        "released_at": "2026-12-07T23:06:21.912467+00:00"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/manifests/MANIFEST-PSA-B",
+      "status": 200,
+      "request_id": "0c09e22f73b84cc096e57ba2e0ff11ed",
+      "response": {
+        "code": "MANIFEST-PSA-B",
+        "accession_code": "PSA-B",
+        "readback_code": "RB-PSA-B",
+        "manifest_sha": "dd56c370adc7b5efb7897fb441ac99e3acffce7add09820d992affd3825f62b6",
+        "evidence": {
+          "accession": "PSA-B",
+          "side_photo": "PHOTO-PSA-B",
+          "orientation": "face",
+          "observed_sha": "f8fca640332c7bebd1bedb6bd57a65ab44114877e69027cd3460c7ea1d520ada",
+          "physical_ring": "RING-PSA-B",
+          "read_only_receipt": "RECEIPT-PSA-B"
+        },
+        "released_by": "admin",
+        "released_at": "2026-12-07T23:06:21.947829+00:00"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/accessions/PSA-A/manifests",
+      "status": 409,
+      "request_id": "6b5132f75634483886700e8306c38d08",
+      "response": {
+        "detail": "Read-back is not from this accession and exact content"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/audit?limit=100",
+      "status": 200,
+      "request_id": "cb36a27adcf04cc5a295498dad281319",
+      "response": [
+        {
+          "request_id": "6b5132f75634483886700e8306c38d08",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/accessions/{code}/manifests",
+          "status": 409,
+          "happened_at": "2026-12-07T23:06:23.234102+00:00"
+        },
+        {
+          "request_id": "225ce552b4cd4c1c9aec389b47248338",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/readbacks",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:23.118916+00:00"
+        },
+        {
+          "request_id": "4171257630264b9bbe973552cfcc0848",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/accessions/{code}/manifests",
+          "status": 403,
+          "happened_at": "2026-12-07T23:06:22.023058+00:00"
+        },
+        {
+          "request_id": "42d64c577a9e417d9aa16d39c246786b",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/accessions/{code}/manifests",
+          "status": 409,
+          "happened_at": "2026-12-07T23:06:22.010766+00:00"
+        },
+        {
+          "request_id": "ac50e9bd4d934693bbb446562eacd028",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/accessions/{code}/manifests",
+          "status": 409,
+          "happened_at": "2026-12-07T23:06:21.986846+00:00"
+        },
+        {
+          "request_id": "65842f54577f4a01aa00ff6d1c4be7c0",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/accessions/{code}/manifests",
+          "status": 404,
+          "happened_at": "2026-12-07T23:06:21.970185+00:00"
+        },
+        {
+          "request_id": "6fa5cf2cba3b419981bc8ebd2e977130",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/accessions/{code}/manifests",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:21.954935+00:00"
+        },
+        {
+          "request_id": "dfecb05bd0684243a3c393f50d331c9c",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/accessions/{code}/manifests",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:21.931925+00:00"
+        },
+        {
+          "request_id": "9ce85b37b1da4213b3d8cb49b768e7bf",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/readbacks",
+          "status": 409,
+          "happened_at": "2026-12-07T23:06:21.887603+00:00"
+        },
+        {
+          "request_id": "4e780a23d742400a994b2f7aa763d4e2",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/readbacks",
+          "status": 409,
+          "happened_at": "2026-12-07T23:06:21.874325+00:00"
+        },
+        {
+          "request_id": "a910f48182d043c1b37e2288214f0107",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/readbacks",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:21.860562+00:00"
+        },
+        {
+          "request_id": "8c0514c989f546feae122f2b876e874e",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/readbacks",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:21.822741+00:00"
+        },
+        {
+          "request_id": "c562308cb0654b899f82c34f769e19fc",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/reverse-proof",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:21.763291+00:00"
+        },
+        {
+          "request_id": "c75d2244577a41b589f7252d3c525eb7",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/reverse-proof",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:21.741541+00:00"
+        },
+        {
+          "request_id": "b3a9388d2f1a4c2c82c9d34333f8086f",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/reverse-proof",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:21.684693+00:00"
+        },
+        {
+          "request_id": "5ce9f98ec83f434f9f6a266299cba058",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/reverse-proof",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:21.605183+00:00"
+        },
+        {
+          "request_id": "81d00c723f5f4e0d88b5a98f2d56597b",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/predict",
+          "status": 202,
+          "happened_at": "2026-12-07T23:06:21.284756+00:00"
+        },
+        {
+          "request_id": "37d191261b8d424cb9447fcb647382c3",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/predict",
+          "status": 202,
+          "happened_at": "2026-12-07T23:06:20.968941+00:00"
+        },
+        {
+          "request_id": "029a68f250174fa390d4fa6859cd7113",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/predict",
+          "status": 202,
+          "happened_at": "2026-12-07T23:06:20.675088+00:00"
+        },
+        {
+          "request_id": "456b446b31c546b292619c7137b62c5a",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/labels/{code}/predict",
+          "status": 202,
+          "happened_at": "2026-12-07T23:06:20.336307+00:00"
+        },
+        {
+          "request_id": "02fd7cae2318420eb11aa74450cef86a",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/accessions/{code}/labels",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:20.325007+00:00"
+        },
+        {
+          "request_id": "23b157c8168f4a0db73ce81a66092c44",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/accessions/{code}/labels",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:20.277143+00:00"
+        },
+        {
+          "request_id": "ef65c25aa47b470cb5c5b204308be006",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/accessions/{code}/labels",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:20.263952+00:00"
+        },
+        {
+          "request_id": "686a71a45a6c48919c7e3d833245c7d5",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/accessions/{code}/labels",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:20.249918+00:00"
+        },
+        {
+          "request_id": "ca11b816150340eca54255d5f957eaa4",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/accessions",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:20.192393+00:00"
+        },
+        {
+          "request_id": "8238b08dde1d4eca8dae7d97482df31b",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/accessions",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:20.152956+00:00"
+        },
+        {
+          "request_id": "d8a268e852bf41ef99c8c078c925b3d6",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/accessions",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:20.113281+00:00"
+        },
+        {
+          "request_id": "20f6eb5dc8854eb798796d89fee47044",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/accessions",
+          "status": 201,
+          "happened_at": "2026-12-07T23:06:20.098972+00:00"
+        },
+        {
+          "request_id": "ca01678ce15e4b0bbb9fd434beac45fe",
+          "actor": "viewer",
+          "method": "POST",
+          "path": "/auth/login",
+          "status": 200,
+          "happened_at": "2026-12-07T23:06:20.082771+00:00"
+        },
+        {
+          "request_id": "5473424970534219b481988bd2ea433b",
+          "actor": "operator",
+          "method": "POST",
+          "path": "/auth/login",
+          "status": 200,
+          "happened_at": "2026-12-07T23:06:19.933907+00:00"
+        },
+        {
+          "request_id": "f19b132cf08a485782e87963d27ddee3",
+          "actor": "admin",
+          "method": "POST",
+          "path": "/auth/login",
+          "status": 200,
+          "happened_at": "2026-12-07T23:06:19.742752+00:00"
+        }
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "request_id": "6b5132f75634483886700e8306c38d08",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/accessions/{code}/manifests",
+      "status": 409,
+      "happened_at": "2026-12-07T23:06:23.234102+00:00"
+    },
+    {
+      "request_id": "225ce552b4cd4c1c9aec389b47248338",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/readbacks",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:23.118916+00:00"
+    },
+    {
+      "request_id": "4171257630264b9bbe973552cfcc0848",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/accessions/{code}/manifests",
+      "status": 403,
+      "happened_at": "2026-12-07T23:06:22.023058+00:00"
+    },
+    {
+      "request_id": "42d64c577a9e417d9aa16d39c246786b",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/accessions/{code}/manifests",
+      "status": 409,
+      "happened_at": "2026-12-07T23:06:22.010766+00:00"
+    },
+    {
+      "request_id": "ac50e9bd4d934693bbb446562eacd028",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/accessions/{code}/manifests",
+      "status": 409,
+      "happened_at": "2026-12-07T23:06:21.986846+00:00"
+    },
+    {
+      "request_id": "65842f54577f4a01aa00ff6d1c4be7c0",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/accessions/{code}/manifests",
+      "status": 404,
+      "happened_at": "2026-12-07T23:06:21.970185+00:00"
+    },
+    {
+      "request_id": "6fa5cf2cba3b419981bc8ebd2e977130",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/accessions/{code}/manifests",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:21.954935+00:00"
+    },
+    {
+      "request_id": "dfecb05bd0684243a3c393f50d331c9c",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/accessions/{code}/manifests",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:21.931925+00:00"
+    },
+    {
+      "request_id": "9ce85b37b1da4213b3d8cb49b768e7bf",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/readbacks",
+      "status": 409,
+      "happened_at": "2026-12-07T23:06:21.887603+00:00"
+    },
+    {
+      "request_id": "4e780a23d742400a994b2f7aa763d4e2",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/readbacks",
+      "status": 409,
+      "happened_at": "2026-12-07T23:06:21.874325+00:00"
+    },
+    {
+      "request_id": "a910f48182d043c1b37e2288214f0107",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/readbacks",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:21.860562+00:00"
+    },
+    {
+      "request_id": "8c0514c989f546feae122f2b876e874e",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/readbacks",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:21.822741+00:00"
+    },
+    {
+      "request_id": "c562308cb0654b899f82c34f769e19fc",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/reverse-proof",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:21.763291+00:00"
+    },
+    {
+      "request_id": "c75d2244577a41b589f7252d3c525eb7",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/reverse-proof",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:21.741541+00:00"
+    },
+    {
+      "request_id": "b3a9388d2f1a4c2c82c9d34333f8086f",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/reverse-proof",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:21.684693+00:00"
+    },
+    {
+      "request_id": "5ce9f98ec83f434f9f6a266299cba058",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/reverse-proof",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:21.605183+00:00"
+    },
+    {
+      "request_id": "81d00c723f5f4e0d88b5a98f2d56597b",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/predict",
+      "status": 202,
+      "happened_at": "2026-12-07T23:06:21.284756+00:00"
+    },
+    {
+      "request_id": "37d191261b8d424cb9447fcb647382c3",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/predict",
+      "status": 202,
+      "happened_at": "2026-12-07T23:06:20.968941+00:00"
+    },
+    {
+      "request_id": "029a68f250174fa390d4fa6859cd7113",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/predict",
+      "status": 202,
+      "happened_at": "2026-12-07T23:06:20.675088+00:00"
+    },
+    {
+      "request_id": "456b446b31c546b292619c7137b62c5a",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/labels/{code}/predict",
+      "status": 202,
+      "happened_at": "2026-12-07T23:06:20.336307+00:00"
+    },
+    {
+      "request_id": "02fd7cae2318420eb11aa74450cef86a",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/accessions/{code}/labels",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:20.325007+00:00"
+    },
+    {
+      "request_id": "23b157c8168f4a0db73ce81a66092c44",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/accessions/{code}/labels",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:20.277143+00:00"
+    },
+    {
+      "request_id": "ef65c25aa47b470cb5c5b204308be006",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/accessions/{code}/labels",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:20.263952+00:00"
+    },
+    {
+      "request_id": "686a71a45a6c48919c7e3d833245c7d5",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/accessions/{code}/labels",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:20.249918+00:00"
+    },
+    {
+      "request_id": "ca11b816150340eca54255d5f957eaa4",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/accessions",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:20.192393+00:00"
+    },
+    {
+      "request_id": "8238b08dde1d4eca8dae7d97482df31b",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/accessions",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:20.152956+00:00"
+    },
+    {
+      "request_id": "d8a268e852bf41ef99c8c078c925b3d6",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/accessions",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:20.113281+00:00"
+    },
+    {
+      "request_id": "20f6eb5dc8854eb798796d89fee47044",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/accessions",
+      "status": 201,
+      "happened_at": "2026-12-07T23:06:20.098972+00:00"
+    },
+    {
+      "request_id": "ca01678ce15e4b0bbb9fd434beac45fe",
+      "actor": "viewer",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200,
+      "happened_at": "2026-12-07T23:06:20.082771+00:00"
+    },
+    {
+      "request_id": "5473424970534219b481988bd2ea433b",
+      "actor": "operator",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200,
+      "happened_at": "2026-12-07T23:06:19.933907+00:00"
+    },
+    {
+      "request_id": "f19b132cf08a485782e87963d27ddee3",
+      "actor": "admin",
+      "method": "POST",
+      "path": "/auth/login",
+      "status": 200,
+      "happened_at": "2026-12-07T23:06:19.742752+00:00"
+    }
+  ]
+}
